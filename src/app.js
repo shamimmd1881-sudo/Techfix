@@ -40,7 +40,7 @@ async function start() {
     firestore: await store.db.collection('bot_state').doc('admin').get().then(() => true, () => false)
   });
 
-  // Small health endpoint for Northflank; it exposes no data.
+  // Small health endpoint for the host or an uptime check; it exposes no data.
   const server = http.createServer((req, res) => {
     const ok = req.url === '/health' || req.url === '/';
     res.writeHead(ok ? 200 : 404, { 'content-type': 'application/json' });

@@ -3,7 +3,7 @@
 TechFix ওয়েবসাইটের Firestore ডেটা (লাইভ চ্যাট, contact মেসেজ, অ্যাপয়েন্টমেন্ট) Telegram থেকে পরিচালনার বট।
 ওয়েবসাইট আলাদাভাবে Netlify-তে চলে; দুটোর যোগাযোগ শুধু Firestore দিয়ে।
 
-- **Deploy:** [NORTHFLANK.md](NORTHFLANK.md)
+- **Deploy:** [SUGA.md](SUGA.md) (বিকল্প: [NORTHFLANK.md](NORTHFLANK.md))
 - **কমান্ড ভুলে গেলে:** টার্মিনালে `npm run help`, Telegram-এ `/help`
 
 ## দ্রুত শুরু (Node 22+)

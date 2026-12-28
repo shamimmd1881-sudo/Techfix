@@ -33,7 +33,7 @@ function loadConfig() {
       from: str('MAIL_FROM', str('SMTP_USER'))
     };
   }
-  if (!config.botToken) throw new Error('Missing TELEGRAM_BOT_TOKEN (set it in .env or in the Northflank environment variables)');
+  if (!config.botToken) throw new Error('Missing TELEGRAM_BOT_TOKEN (set it in .env or in your hosting variables)');
   return config;
 }
 

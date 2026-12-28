@@ -11,21 +11,16 @@ TechFix কমান্ড
   npm run encode-key -- serviceAccountKey.json
                               Firebase key → base64
 
-আপডেট পাঠানো (Northflank নিজে deploy করবে)
+আপডেট পাঠানো (Suga নিজে deploy করবে)
   git add .
   git commit -m "কী বদলালেন"
   git push
 
-Northflank CLI (ঐচ্ছিক)
-  npm i -g @northflank/cli
-  northflank login
-  northflank context use project
-  northflank context use service
-  northflank get service logs --tail      লাইভ লগ
-  northflank restart service              restart
-  northflank start service build          আবার build
-  northflank pause service                সাময়িক বন্ধ
-  northflank resume service               আবার চালু
+Suga (ওয়েবসাইট থেকে, কমান্ড লাগে না)
+  লগ দেখা        service → Logs
+  variable বদল   Variables → Save changes → Deploy
+  আগের version    History → Restore as draft → Deploy
+  বিস্তারিত       SUGA.md
 
 Telegram: /help লিখুন, বা নিচের বাটন ব্যবহার করুন।
 `);
