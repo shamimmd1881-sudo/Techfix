@@ -2,20 +2,20 @@
 // One place for every command and button, so /help, Telegram's "/" menu and
 // the keyboard never drift apart.
 const BUTTONS = {
-  chats: '💬 চ্যাট',
-  appointments: '📅 অ্যাপয়েন্টমেন্ট',
-  status: '📊 স্ট্যাটাস',
-  help: '❓ সাহায্য'
+  chats: '💬 Chats',
+  appointments: '📅 Appointments',
+  status: '📊 Status',
+  help: '❓ Help'
 };
 
 const COMMANDS = [
-  { command: 'chats', description: 'লাইভ চ্যাট লিস্ট' },
-  { command: 'appointments', description: 'বাকি থাকা অ্যাপয়েন্টমেন্ট' },
-  { command: 'status', description: 'বট ঠিকমতো চলছে কিনা' },
-  { command: 'broadcast', description: 'সবাইকে মেসেজ: /broadcast আপনার লেখা' },
-  { command: 'stopchat', description: 'মেসেজিং মোড বন্ধ' },
-  { command: 'cancel', description: 'চলমান কাজ বাতিল' },
-  { command: 'help', description: 'সব কমান্ড দেখুন' }
+  { command: 'chats', description: 'Live chat list' },
+  { command: 'appointments', description: 'Pending appointments' },
+  { command: 'status', description: 'Check that the bot is working' },
+  { command: 'broadcast', description: 'Message everyone: /broadcast your text' },
+  { command: 'stopchat', description: 'Turn off messaging mode' },
+  { command: 'cancel', description: 'Cancel the current action' },
+  { command: 'help', description: 'Show all commands' }
 ];
 
 const keyboard = {
@@ -28,11 +28,11 @@ const keyboard = {
 };
 
 const helpText =
-  `<b>TechFix কন্ট্রোল</b>\nকমান্ড মনে রাখতে হবে না — নিচের বাটন বা "/" মেনু ব্যবহার করুন।\n\n` +
+  `<b>TechFix Controls</b>\n\n` +
   COMMANDS.map(c => `/${c.command} — ${c.description}`).join('\n') +
-  `\n\n<b>Reply দিয়ে যা করা যায়</b>\n` +
-  `• Contact নোটিফিকেশনে Reply → কাস্টমারকে ইমেইল যাবে\n` +
-  `• Live chat নোটিফিকেশনে Reply → ভিজিটর মেসেজ পাবে\n` +
-  `• Appointment-এ বাটন চাপুন, অথবা Reply করে <code>/status Contacted</code>`;
+  `\n\n<b>What you can do by replying</b>\n` +
+  `• Reply to a contact notification → emails the customer\n` +
+  `• Reply to a live chat notification → messages the visitor\n` +
+  `• For an appointment, tap a button, or reply with <code>/status Contacted</code>`;
 
 module.exports = { BUTTONS, COMMANDS, keyboard, helpText };
