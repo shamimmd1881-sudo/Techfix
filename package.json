@@ -1,16 +1,22 @@
 {
   "name": "techfix-telegram-integration",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "private": true,
   "description": "Telegram bridge for TechFix Firebase admin panel: contacts, appointments and live chat notifications/replies.",
   "main": "server.js",
-  "scripts": { "start": "node server.js", "dev": "node --watch server.js" },
-  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "help": "node scripts/help.js",
+    "doctor": "node scripts/doctor.js",
+    "encode-key": "node scripts/encode-key.js",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": { "node": ">=22" },
   "dependencies": {
     "dotenv": "^16.4.7",
-    "express": "^4.21.2",
-    "firebase-admin": "^13.0.2",
-    "nodemailer": "^6.9.16",
-    "node-telegram-bot-api": "^0.66.0"
+    "firebase-admin": "^14.7.0",
+    "node-telegram-bot-api": "^1.2.0",
+    "nodemailer": "^11.4.1"
   }
 }
